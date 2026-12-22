@@ -22,7 +22,7 @@ import IntelligenceX2027 from './pages/IntelligenceX2027';
 import IntelligenceX2027Registration from './pages/IntelligenceX2027Registration';
 import QuantumAIAndRiskManagement from './pages/events/Quantum_AI_and_risk_management';
 import MatsuokaSeminar2026 from './pages/events/MatsuokaSeminar2026';
-import SoAI2027ExecutiveProgramme from './pages/events/SoAI2027ExecutiveProgramme';
+// import SoAI2027ExecutiveProgramme from './pages/events/SoAI2027ExecutiveProgramme';
 import IntelligenceX2026Tutorials from './pages/events/IntelligenceX2026Tutorials';
 import IntelligenceX2026Showcase from './pages/events/IntelligenceX2026Showcase';
 import IntelligenceX2026Accommodation from './pages/events/IntelligenceX2026Accommodation';
@@ -76,7 +76,7 @@ function App() {
           <Route path="events/intelligencex-2026/call-for-papers" element={<IntelligenceX2026CallForPapers />} />
           <Route path="events/quantum-ai-risk-management" element={<QuantumAIAndRiskManagement />} />
           <Route path="events/20261127-282974" element={<MatsuokaSeminar2026 />} />
-          <Route path="events/soai-2027-executive-programme" element={<SoAI2027ExecutiveProgramme />} />
+          {/* <Route path="events/soai-2027-executive-programme" element={<SoAI2027ExecutiveProgramme />} /> */}
           <Route path="payment-success" element={<PaymentSuccess />} />
           <Route path="news" element={<News />} />
           <Route path="maintenance" element={<Maintenance />} />
