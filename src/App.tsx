@@ -18,8 +18,11 @@ import ComingSoon from './pages/ComingSoon';
 import MembershipRegister from './pages/MembershipRegister';
 import MembershipSuccess from './pages/MembershipSuccess';
 import IntelligenceX2026 from './pages/IntelligenceX2026';
+import IntelligenceX2027 from './pages/IntelligenceX2027';
+import IntelligenceX2027Registration from './pages/IntelligenceX2027Registration';
 import QuantumAIAndRiskManagement from './pages/events/Quantum_AI_and_risk_management';
 import MatsuokaSeminar2026 from './pages/events/MatsuokaSeminar2026';
+import SoAI2027ExecutiveProgramme from './pages/events/SoAI2027ExecutiveProgramme';
 import IntelligenceX2026Tutorials from './pages/events/IntelligenceX2026Tutorials';
 import IntelligenceX2026Showcase from './pages/events/IntelligenceX2026Showcase';
 import IntelligenceX2026Accommodation from './pages/events/IntelligenceX2026Accommodation';
@@ -57,6 +60,8 @@ function App() {
           <Route path="training/agentic-coding" element={<AgenticCoding />} />
           <Route path="events" element={<Events />} />
           <Route path="events/intelligencex-2026" element={<IntelligenceX2026 />} />
+          <Route path="events/intelligencex-2027" element={<IntelligenceX2027 />} />
+          <Route path="events/intelligencex-2027/register" element={<IntelligenceX2027Registration />} />
           <Route path="events/intelligencex-2026/register" element={<Navigate to="/events/intelligencex-2026" replace />} />
           <Route path="events/intelligencex-2026/tutorials" element={<IntelligenceX2026Tutorials />} />
           <Route path="events/intelligencex-2026/showcase" element={<IntelligenceX2026Showcase />} />
@@ -71,6 +76,7 @@ function App() {
           <Route path="events/intelligencex-2026/call-for-papers" element={<IntelligenceX2026CallForPapers />} />
           <Route path="events/quantum-ai-risk-management" element={<QuantumAIAndRiskManagement />} />
           <Route path="events/20261127-282974" element={<MatsuokaSeminar2026 />} />
+          <Route path="events/soai-2027-executive-programme" element={<SoAI2027ExecutiveProgramme />} />
           <Route path="payment-success" element={<PaymentSuccess />} />
           <Route path="news" element={<News />} />
           <Route path="maintenance" element={<Maintenance />} />

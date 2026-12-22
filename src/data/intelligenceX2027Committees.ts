@@ -1,0 +1,33 @@
+export const intelligenceX2027CommitteeChairs = {
+  conferenceOrganizing: "Prof. Dr. Ralf Borndoerfer",
+  program: "Prof. Dr. Thorsten Koch",
+};
+
+export const intelligenceX2027ScientificCommittee = [
+  "Bastian Bergmann (ETH Zürich, Switzerland)",
+  "Ralf Borndoerfer (Freie Universität Berlin & Zuse Institute Berlin, Germany)",
+  "Agostino Capponi (Columbia University, USA)",
+  "Chun-houh Chen (Academia Sinica, Taiwan)",
+  "Ray-Bing Chen (National Tsing Hua University, Taiwan)",
+  "Ying Chen (National University of Singapore, Singapore)",
+  "Patrick Chia (National University Health System, Singapore)",
+  "Philippe Codognet (CNRS / Sorbonne University / University of Tokyo, France)",
+  "Katsuki Fujisawa (Institute of Science Tokyo, Japan)",
+  "Paolo Giudici (University of Pavia, Italy)",
+  "Xin Guo (University of California, Berkeley, USA)",
+  "Nikolaus Hautsch (University of Vienna, Austria)",
+  "Tomoyuki Higuchi (Chuo University, Japan)",
+  "Satoshi Ito (The Institute of Statistical Mathematics, Japan)",
+  "Thorsten Koch (Zuse Institute Berlin & TU Berlin, Germany)",
+  "Stefan Lessmann (Humboldt-Universität zu Berlin, Germany)",
+  "Sven Leyffer (Argonne National Laboratory, USA)",
+  "Rujira Ouncharoen (Chiang Mai University, Thailand)",
+  "Huyên Pham (École Polytechnique, France)",
+  "Paulo Canas Rodrigues (Federal University of Bahia, Brazil)",
+  "Xun Shen (Tokyo University of Agriculture and Technology, Japan)",
+  "Nikola Pascher (Zurich University of Applied Sciences, Switzerland)",
+  "Yuji Shinano (Zuse Institute Berlin, Germany)",
+  "Josef Teichmann (ETH Zürich, Switzerland)",
+  "Simon Trimborn (University of Amsterdam, Netherlands)",
+  "Qiwei Yao (London School of Economics and Political Science, UK)",
+];
